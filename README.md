@@ -55,7 +55,7 @@ O mapa mostra a soma dos valores vendidos por setor e faixa horária.
 ### Relatos por local e faixa horária
 O mapa mostra a quantidade de relatos registrados por local e faixa horária.
 
-![Mapa de calor dos relatos](imagens/mapa_relatos.png)
+![Mapa de calor dos relatos]mapa_relatos.png)
 
 ## Cruzamento e ponto crítico indicado na aba Resumo
 A aba `Resumo` da planilha aponta como ponto crítico **Praça de Alimentação, 20h–22h**, com **Estoque** como principal motivo, **10 relatos** e variação de vendas informada de **-18,5%**. A aba Resumo também já contém três recomendações preenchidas.
