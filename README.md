@@ -10,7 +10,7 @@ Este repositório reúne os dados e a análise da planilha do Festival Ilha do S
 | Maria Rita Cruz Gonçalves | [ciência de dados] |
 | Nívea Prates Medrado | [ciência de dados] |
 | Marcos Vinycius Santos Cunha | [ciência de dados] |
-| Frans Richardes Sousa Rabelo Junior | [Informar trilha] |
+| Frans Richardes Sousa Rabelo Junior | [Automação de IA] |
 | Wanderson Eduardo Pacheco | [ciência de dados] |
 | Akhla dos Santos Carvalho | [ciência de dados] |
 
